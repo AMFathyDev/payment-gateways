@@ -1,0 +1,73 @@
+name: payment_gateway
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Provides iOS-style icons for Flutter apps
+  cupertino_icons: ^1.0.8
+
+  # A Flutter plugin to integrate Stripe payment processing
+  flutter_stripe: ^11.5.0
+
+  # Helps with responsive UI design by adapting layout to different screen sizes
+  flutter_screenutil: ^5.9.3
+
+  # Renders SVG (Scalable Vector Graphics) images in Flutter
+  flutter_svg: ^2.0.7
+
+  # Provides the Font Awesome icon pack for Flutter
+  font_awesome_flutter: ^10.9.0
+
+  # A powerful HTTP client for making API requests
+  dio: ^5.3.2
+
+  # A functional programming library for handling Either types (success/failure)
+  eitherx: ^2.0.1
+
+  # State management library for Flutter using the BLoC (Business Logic Component) pattern
+  flutter_bloc: ^9.1.1
+
+  # A Flutter plugin to integrate PayPal payment processing
+  flutter_paypal_payment: ^1.0.8
+
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^5.0.0
+
+
+flutter:
+
+
+  uses-material-design: true
+
+
+  assets:
+    - assets/icons/
+    - assets/images/
+
+
+
+  fonts:
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/inter/Inter_18pt-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/inter/Inter_18pt-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/inter/Inter_18pt-SemiBold.ttf
+          weight: 600
